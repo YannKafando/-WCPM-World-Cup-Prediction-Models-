@@ -1,0 +1,22 @@
+[
+  {
+    "home_team": "France",
+    "away_team": "Argentine",
+    "date": "2026-07-12",
+    "competition": "Amicable",
+    "winner": "France",
+    "probabilities": {
+      "home": 0.4091,
+      "draw": 0.1818,
+      "away": 0.4091
+    },
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "features": 1275,
+    "timestamp": "2026-07-11T18:18:13.824348",
+    "plot_path": "data/visuals/france_argentine_20260711_181813.png",
+    "analysis_time": "2026-07-11T18:18:14.006584"
+  }
+]
